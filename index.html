@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movieza — Movies & Dramas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#">MOVIEZA</a>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#movies">Movies</a>
+    <a href="#dramas">Dramas</a>
+    <a href="#watchlist">Watchlist</a>
+    <a href="#playlists">Playlists</a>
+  </nav>
+
+  <button class="login-btn" onclick="openLogin()">Login</button>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div>
+      <span class="badge">🤖 AI MOVIE DISCOVERY</span>
+      <h1>Discover your next<br><span>favorite story.</span></h1>
+      <p>Search movies, dramas and series from authorized sources in one place.</p>
+
+      <div class="search-box">
+        <input id="searchInput" type="text"
+          placeholder="Search movies, dramas, actors...">
+        <button onclick="searchMovies()">🔎 Search</button>
+      </div>
+
+      <button class="ai-btn" onclick="aiSearch()">🤖 Try AI Search</button>
+    </div>
+  </section>
+
+  <section id="movies" class="section">
+    <div class="section-title">
+      <h2>🔥 Trending Movies</h2>
+      <a href="#">View all</a>
+    </div>
+
+    <div class="movie-grid" id="movieGrid"></div>
+  </section>
+
+  <section id="dramas" class="section">
+    <div class="section-title">
+      <h2>📺 Popular Dramas</h2>
+      <a href="#">View all</a>
+    </div>
+
+    <div class="movie-grid" id="dramaGrid"></div>
+  </section>
+
+  <section class="section">
+    <h2>🌍 Browse by Language</h2>
+
+    <div class="languages">
+      <button>🇵🇰 Urdu</button>
+      <button>🇮🇳 Hindi</button>
+      <button>🇬🇧 English</button>
+      <button>🇰🇷 Korean</button>
+      <button>🇹🇷 Turkish</button>
+      <button>🇨🇳 Chinese</button>
+    </div>
+  </section>
+
+  <section id="watchlist" class="section">
+    <div class="section-title">
+      <h2>❤️ My Watchlist</h2>
+    </div>
+    <div id="watchlistGrid" class="movie-grid">
+      <p class="empty">Your watchlist is empty.</p>
+    </div>
+  </section>
+
+  <section id="playlists" class="section">
+    <div class="section-title">
+      <h2>📋 My Playlists</h2>
+      <button onclick="createPlaylist()">+ Create Playlist</button>
+    </div>
+
+    <div id="playlistBox" class="playlist-box">
+      <p>No playlists yet.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-logo">MOVIEZA</div>
+  <p>AI-powered movie & drama discovery platform.</p>
+  <div>
+    <a href="#">About</a>
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+    <a href="#">Contact</a>
+  </div>
+  <p>© 2026 Movieza</p>
+</footer>
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+  <div class="modal-card">
+    <button class="close" onclick="closeLogin()">×</button>
+    <h2>Welcome to Movieza</h2>
+    <p>Login to save your watchlist and playlists.</p>
+
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+
+    <button class="primary">Login</button>
+
+    <p class="small">Don't have an account?
+      <a href="#">Sign Up</a>
+    </p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
